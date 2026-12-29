@@ -1,0 +1,181 @@
+<template id="tpl-calc">
+<div class="calc" data-calc-root>
+  <form class="calc__form" novalidate aria-label="Preisrechner">
+    <fieldset class="calc__step">
+      <legend><span class="step-no">1</span> Primärer Verkaufskanal</legend>
+      <p class="calc__hint">Dieser Kanal ist im Grundpreis enthalten.</p>
+      <div class="calc__body seg-opts">
+        <label class="opt-card"><input type="radio" name="__P__primary" value="Amazon" checked><span>Amazon</span></label>
+        <label class="opt-card"><input type="radio" name="__P__primary" value="eBay"><span>eBay</span></label>
+        <label class="opt-card"><input type="radio" name="__P__primary" value="Shopify"><span>Shopify</span></label>
+        <label class="opt-card"><input type="radio" name="__P__primary" value="Anderer"><span>Anderer</span></label>
+      </div>
+      <div class="field mt-16" data-c-primary-other hidden>
+        <label class="label" for="__P__primaryOther">Welcher Kanal?</label>
+        <input class="input" id="__P__primaryOther" placeholder="z. B. Kaufland, Otto, WooCommerce" data-c="primaryOther">
+      </div>
+    </fieldset>
+
+    <fieldset class="calc__step">
+      <legend><span class="step-no">2</span> Weitere Verkaufskanäle <span class="opt">je +29,90&nbsp;€</span></legend>
+      <div class="calc__body">
+        <div class="chips" data-c-extras>
+          <label class="chip"><input type="checkbox" value="Amazon"><span>Amazon</span></label>
+          <label class="chip"><input type="checkbox" value="eBay" checked><span>eBay</span></label>
+          <label class="chip"><input type="checkbox" value="Shopify" checked><span>Shopify</span></label>
+          <label class="chip"><input type="checkbox" value="Kaufland"><span>Kaufland</span></label>
+          <label class="chip"><input type="checkbox" value="Otto"><span>Otto</span></label>
+          <label class="chip"><input type="checkbox" value="WooCommerce"><span>WooCommerce</span></label>
+          <label class="chip"><input type="checkbox" value="Etsy"><span>Etsy</span></label>
+        </div>
+        <div class="stepper">
+          <label for="__P__otherCount">Sonstige weitere Kanäle</label>
+          <div class="stepper__ctl">
+            <button type="button" data-step="-1" aria-label="Einen sonstigen Kanal weniger">−</button>
+            <input id="__P__otherCount" type="number" inputmode="numeric" min="0" max="20" step="1" value="0" data-c="otherCount" aria-describedby="__P__otherCount-err">
+            <button type="button" data-step="1" aria-label="Einen sonstigen Kanal mehr">+</button>
+          </div>
+        </div>
+        <p class="field-error mt-8" id="__P__otherCount-err"></p>
+      </div>
+    </fieldset>
+
+    <fieldset class="calc__step">
+      <legend><span class="step-no">3</span> Monatliche Bestellungen <span class="opt">2.500 inklusive</span></legend>
+      <p class="calc__hint" id="__P__orders-hint">Bis 5.000 Bestellungen +4,90&nbsp;€, bis 10.000 +9,90&nbsp;€, danach je weitere 5.000 +4,90&nbsp;€. Ab 25.001 individuell.</p>
+      <div class="calc__body">
+        <div class="orders">
+          <label class="sr-only" for="__P__orders">Monatliche Bestellungen</label>
+          <input class="input input-num" id="__P__orders" type="number" inputmode="numeric" min="0" step="1" value="1800" data-c="orders" aria-describedby="__P__orders-hint __P__orders-err">
+          <span class="orders__unit">Bestellungen / Monat</span>
+        </div>
+        <p class="field-error mt-8" id="__P__orders-err"></p>
+        <div class="range">
+          <input type="range" min="0" max="25000" step="100" value="1800" data-c="ordersRange" aria-label="Monatliche Bestellungen per Schieberegler" aria-describedby="__P__orders-hint">
+          <div class="range__scale range__scale--or" aria-hidden="true"><span>0</span><span>5.000</span><span>10.000</span><span>15.000</span><span>20.000</span><span>25.000+</span></div>
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset class="calc__step">
+      <legend><span class="step-no">4</span> Beleguploads pro Monat <span class="opt">500 inklusive</span></legend>
+      <p class="calc__hint" id="__P__receipts-hint">Bis 1.000 Belege +24,90&nbsp;€, bis 1.500 Belege +49,90&nbsp;€ – und so weiter.</p>
+      <div class="calc__body">
+        <div class="orders">
+          <label class="sr-only" for="__P__receipts">Belege pro Monat</label>
+          <input class="input input-num" id="__P__receipts" type="number" inputmode="numeric" min="0" step="1" value="800" data-c="receipts" aria-describedby="__P__receipts-hint __P__receipts-err">
+          <span class="orders__unit">Belege / Monat</span>
+        </div>
+        <p class="field-error mt-8" id="__P__receipts-err"></p>
+        <div class="range range--rc">
+          <input type="range" min="0" max="3000" step="50" value="800" data-c="receiptsRange" aria-label="Belege pro Monat per Schieberegler" aria-describedby="__P__receipts-hint">
+          <div class="range__scale range__scale--rc" aria-hidden="true"><span>0</span><span>500</span><span>1.000</span><span>1.500</span><span>2.000</span><span>2.500</span><span>3.000+</span></div>
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset class="calc__step">
+      <legend><span class="step-no">5</span> Buchhaltungssystem</legend>
+      <div class="calc__body">
+        <label class="sr-only" for="__P__system">Buchhaltungssystem</label>
+        <select class="select" id="__P__system" data-c="system">
+          <option value="">Bitte wählen</option>
+          <option>DATEV</option>
+          <option>Lexware</option>
+          <option value="sevDesk">sevdesk</option>
+          <option>Agenda</option>
+          <option value="Anderes">Anderes System</option>
+          <option value="Keins">Noch keins / weiß ich nicht</option>
+        </select>
+        <div class="field mt-16" data-c-system-other hidden>
+          <label class="label" for="__P__systemOther">Welches System nutzt du?</label>
+          <input class="input" id="__P__systemOther" data-c="systemOther">
+        </div>
+        <div class="note" data-c-system-note hidden></div>
+      </div>
+    </fieldset>
+
+    <fieldset class="calc__step">
+      <legend><span class="step-no">6</span> Jahresabschluss</legend>
+      <div class="calc__body seg-opts seg-opts--3">
+        <label class="opt-card opt-card--sub"><input type="radio" name="__P__annual" value="none" checked><span><b>Nicht benötigt</b><small>eigene Kanzlei</small></span></label>
+        <label class="opt-card opt-card--sub"><input type="radio" name="__P__annual" value="plusfix"><span><b>PlusFix Service</b><small>ab 19&nbsp;€ / Monat</small></span></label>
+        <label class="opt-card opt-card--sub"><input type="radio" name="__P__annual" value="stb"><span><b>Mit Steuerberater</b><small>nach StBVV</small></span></label>
+      </div>
+      <div class="field mt-16" data-c-ja hidden>
+        <label class="label" for="__P__ja">Jahreseinnahmen deines Unternehmens (netto)</label>
+        <select class="select" id="__P__ja" data-c="ja" aria-describedby="__P__ja-err"><option value="">Bitte wählen</option>{{ja_options}}</select>
+        <p class="field-error mt-8" id="__P__ja-err"></p>
+      </div>
+      <div class="note note--warn" data-c-stb hidden>{{i:section}}<span>Kommt ein Steuerberater hinzu, richtet sich dessen Vergütung nach der Steuerberatervergütungsverordnung (StBVV). Diese Kosten bieten wir gesondert an – sie sind nicht im Preis unten enthalten.</span></div>
+    </fieldset>
+
+    <fieldset class="calc__step">
+      <legend><span class="step-no">7</span> Förderung <span class="opt opt--fund">bis zu 80&nbsp;%</span></legend>
+      <p class="calc__hint">Wähle das Bundesland deines Unternehmenssitzes.</p>
+      <div class="calc__body">
+        <label class="sr-only" for="__P__state">Bundesland</label>
+        <select class="select" id="__P__state" data-c="state"><option value="">Bundesland wählen</option>{{state_options}}</select>
+        <div class="note" data-c-state-note hidden></div>
+      </div>
+    </fieldset>
+
+    <fieldset class="calc__step">
+      <legend><span class="step-no">8</span> Zusätzliche Anforderungen <span class="opt" style="background:var(--bg-soft);color:var(--muted)">optional</span></legend>
+      <div class="calc__body">
+        <label class="sr-only" for="__P__notes">Zusätzliche Anforderungen</label>
+        <textarea class="textarea" id="__P__notes" data-c="notes" maxlength="1000" placeholder="z. B. mehrere Lager, Auslandsverkäufe, besondere Zahlungsanbieter" aria-describedby="__P__notes-hint"></textarea>
+        <p class="help mt-8" id="__P__notes-hint">Fließt nicht automatisch in den Preis ein – wir klären es in der Analyse.</p>
+      </div>
+    </fieldset>
+  </form>
+
+  <aside class="result" aria-label="Ergebnis der Preisberechnung" data-c-result>
+    <p class="result__label" data-r-label>Dein monatlicher Preis</p>
+    <div class="result__price" aria-live="polite" aria-atomic="true">
+      <span class="result__from" data-r-from hidden>ab</span>
+      <span class="result__amount" data-r-amount>–</span>
+      <span class="result__unit" data-r-unit>netto / Monat</span>
+    </div>
+    <p class="result__msg" data-r-msg hidden></p>
+    <dl class="result__lines" data-r-lines>
+      <div><dt><i class="sw sw--base" aria-hidden="true"></i>Grundpreis inkl. 1 Kanal</dt><dd data-r-base>159&nbsp;€</dd></div>
+      <div><dt><i class="sw sw--ch" aria-hidden="true"></i><span data-r-extra-label>Weitere Kanäle</span></dt><dd data-r-extra>–</dd></div>
+      <div><dt><i class="sw sw--or" aria-hidden="true"></i><span data-r-or-label>Bestellungen</span></dt><dd data-r-or>–</dd></div>
+      <div><dt><i class="sw sw--rc" aria-hidden="true"></i><span data-r-rc-label>Belege</span></dt><dd data-r-rc>–</dd></div>
+      <div data-r-ja-row hidden><dt><i class="sw sw--ja" aria-hidden="true"></i><span data-r-ja-label>Jahresabschluss</span></dt><dd data-r-ja>–</dd></div>
+      <div data-r-stb-row hidden><dt><i class="sw sw--stb" aria-hidden="true"></i>Steuerberater</dt><dd>nach StBVV</dd></div>
+      <div class="total" data-r-total-row><dt>Monatlich netto</dt><dd data-r-total>–</dd></div>
+    </dl>
+
+    <div class="year" data-r-year-box>
+      <div class="year__head"><span>{{i:calendar}} Gesamtkosten · 12 Monate</span><b data-r-year>–</b></div>
+      <div class="year__bar" aria-hidden="true">
+        <span class="seg seg--base" data-seg="base"></span><span class="seg seg--ch" data-seg="ch"></span><span class="seg seg--or" data-seg="or"></span><span class="seg seg--rc" data-seg="rc"></span><span class="seg seg--ja" data-seg="ja"></span>
+        <span class="year__fund" data-r-fund-overlay></span>
+      </div>
+      <div class="year__legend" aria-hidden="true"><span><i class="sw sw--base"></i>Grundpreis</span><span><i class="sw sw--ch"></i>Kanäle</span><span><i class="sw sw--or"></i>Bestellungen</span><span><i class="sw sw--rc"></i>Belege</span><span data-r-leg-ja hidden><i class="sw sw--ja"></i>Jahresabschluss</span><span data-r-leg-fund hidden><i class="sw sw--fund"></i>Förderung</span></div>
+      <dl class="year__lines" data-r-fund-lines hidden>
+        <div class="fund"><dt>Mögliche Förderung <span data-r-fund-rate></span></dt><dd data-r-fund>–</dd></div>
+        <div class="own"><dt>Dein Eigenanteil · 12 Monate</dt><dd data-r-own>–</dd></div>
+        <div class="sub"><dt>entspricht monatlich</dt><dd data-r-own-m>–</dd></div>
+      </dl>
+      <p class="year__hint" data-r-fund-hint>Wähle dein Bundesland, um deine mögliche Förderung zu sehen: 50&nbsp;% alte, 80&nbsp;% neue Bundesländer.</p>
+    </div>
+
+    <div class="quotas" data-r-quota>
+      <div class="quota" data-r-q-orders>
+        <div class="quota__head"><span>Bestellungen</span><b data-r-quota-text>–</b></div>
+        <div class="quota__bar" aria-hidden="true"><span data-r-bar></span></div>
+      </div>
+      <div class="quota" data-r-q-rc>
+        <div class="quota__head"><span>Belege</span><b data-r-rc-quota>–</b></div>
+        <div class="quota__bar" aria-hidden="true"><span data-r-rc-bar></span></div>
+      </div>
+    </div>
+    <p class="result__sys" data-r-sys hidden>{{i:info}}<span data-r-sys-text></span></p>
+    <a class="btn btn--primary btn--block" href="#analyse" data-r-cta>Kostenlose Analyse &amp; Förder-Check {{i:arrow:arr}}</a>
+    <p class="fine">Alle Preise netto zzgl. USt. · 12 Monate Laufzeit. Förderung vorbehaltlich der Fördervoraussetzungen. Deine Angaben werden nur in deinem Browser berechnet.</p>
+  </aside>
+</div>
+</template>

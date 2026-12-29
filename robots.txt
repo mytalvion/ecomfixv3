@@ -1,0 +1,5 @@
+# Staging: Seiten tragen <meta name="robots" content="noindex, nofollow">.
+# Zum Livegang SITE_URL in build.py setzen, neu bauen und die Sitemap-Zeile aktivieren.
+User-agent: *
+Allow: /
+# Sitemap: https://www.DOMAIN.de/sitemap.xml

@@ -1,0 +1,408 @@
+<a class="skip" href="#main" data-skip>Zum Inhalt springen</a>
+
+<div class="preview-bar on-dark" role="region" aria-label="Vorschauhinweis">
+  <div class="wrap">
+    <p><span class="dot" aria-hidden="true"></span><span><strong>Vorschau</strong><span class="long"> · Preise und Leistungen vorbehaltlich fachlicher und rechtlicher Freigabe</span></span></p>
+    <button type="button" data-notes-toggle aria-pressed="false">Offene Punkte anzeigen</button>
+  </div>
+</div>
+
+<header class="header" data-header>
+  <div class="wrap">
+    {{brand}}
+
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-btn>
+      <span class="sr-only" data-menu-label>Menü öffnen</span>
+      {{i:menu}}
+    </button>
+
+    <nav class="nav" id="site-nav" aria-label="Hauptnavigation" data-nav>
+      <ul>
+        <li><a href="#leistungen" data-nav-link="leistungen">Leistungen</a></li>
+        <li><a href="#schnittstellen" data-nav-link="schnittstellen">Schnittstellen</a></li>
+        <li><a href="#preise" data-nav-link="preise">Preise</a></li>
+        <li><a href="#accelerator" data-nav-link="accelerator">Accelerator</a></li>
+        <li><a href="#ablauf" data-nav-link="ablauf">So funktioniert's</a></li>
+        <li><a href="#faq" data-nav-link="faq">FAQ</a></li>
+        <li class="nav__cta"><a class="btn btn--primary" href="#analyse">Kostenlose Analyse {{i:arrow:arr}}</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn--primary btn--sm header__cta" href="#analyse">Kostenlose Analyse</a>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<!-- ======================================================= START -->
+<section class="page" id="start" data-title="EcomFix – Buchhaltung für Onlinehändler ab 159 € | Amazon, eBay, Shopify" data-desc="E-Commerce-Buchhaltung für Amazon, eBay &amp; Shopify: ab 159 € netto/Monat inkl. 2.500 Bestellungen und 500 Belegen. Bis zu 80 % Förderung möglich. Kostenlose Analyse." tabindex="-1" aria-labelledby="h-start">
+
+  <div class="hero">
+    <div class="wrap hero__grid">
+      <div>
+        <a class="fund-flag" href="#foerderung">
+          <span class="fund-flag__tag">{{i:percent}} Förderung</span>
+          <span class="fund-flag__txt"><b>Gesamtkosten förderfähig:</b> 50&nbsp;% alte · 80&nbsp;% neue Bundesländer*</span>
+          {{i:arrow:arr}}
+        </a>
+        <h1 id="h-start">E‑Commerce-Buchhaltung für Onlinehändler. <span class="accent">Einfach geregelt.</span></h1>
+        <p class="lead">EcomFix übernimmt deine laufende Buchhaltung und verarbeitet Verkaufs-, Zahlungs- und Marktplatzdaten von Amazon, eBay und Shopify – strukturiert, persönlich und zum festen Preis.</p>
+        <div class="price-pill">
+          <span class="price-pill__tag">ab 159&nbsp;€ <small>netto/Monat</small></span>
+          <span class="price-pill__txt">inkl. 1 Verkaufskanal, 2.500 Bestellungen<br>und 500 Belegen · 12 Monate Laufzeit</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="#preise">{{i:calc}} Preis &amp; Förderung</a>
+          <a class="btn btn--ghost" href="#analyse">Kostenlose Analyse {{i:arrow:arr}}</a>
+        </div>
+        <ul class="checks">
+          <li>{{i:check}} Nur für Geschäftskunden</li>
+          <li>{{i:check}} Jahresabschluss optional</li>
+          <li>{{i:check}} Deine Systeme bleiben</li>
+        </ul>
+        <p class="todo">Förderaussage (Programm, Voraussetzungen, Höchstbeträge) vor Livegang konkret benennen und belegen – Irreführungsrisiko nach § 5 UWG.</p>
+      </div>
+
+      <div class="flow">
+        <figure class="flow__card" role="img" aria-label="Schaubild: Daten aus Amazon, eBay und Shopify fließen über Zahlungen und Gebühren geordnet in die Buchhaltung.">
+          <div class="flow__bar">
+            <div class="flow__dots" aria-hidden="true"><i></i><i></i><i></i></div>
+            <span class="flow__title">Geordnete Datenflüsse</span>
+            <span class="status">Abgestimmt</span>
+          </div>
+          <div class="flow__svg">
+            <svg viewBox="0 0 600 400" aria-hidden="true" focusable="false">
+              <path class="flow-line flow-line--base" d="M176 72 C 202 72, 196 200, 222 200"/>
+              <path class="flow-line flow-line--base" d="M176 200 L 222 200"/>
+              <path class="flow-line flow-line--base" d="M176 328 C 202 328, 196 200, 222 200"/>
+              <path class="flow-line flow-line--base" d="M380 200 L 424 200"/>
+              <path class="flow-line" d="M176 72 C 202 72, 196 200, 222 200"/>
+              <path class="flow-line" d="M176 200 L 222 200"/>
+              <path class="flow-line" d="M176 328 C 202 328, 196 200, 222 200"/>
+              <path class="flow-line" d="M380 200 L 424 200"/>
+              <g>
+                <rect x="14" y="40" width="162" height="64" rx="14" fill="#fff" stroke="#DCE3E6"/>
+                {{svglogo:amazon:30:50:26}}
+                <text x="30" y="94" font-size="12" fill="#5A6368">Abrechnung</text>
+              </g>
+              <g>
+                <rect x="14" y="168" width="162" height="64" rx="14" fill="#fff" stroke="#DCE3E6"/>
+                {{svglogo:ebay:30:177:26}}
+                <text x="30" y="222" font-size="12" fill="#5A6368">Verkäufe</text>
+              </g>
+              <g>
+                <rect x="14" y="296" width="162" height="64" rx="14" fill="#fff" stroke="#DCE3E6"/>
+                {{svglogo:shopify:26:305:26}}
+                <text x="30" y="350" font-size="12" fill="#5A6368">Shopdaten</text>
+              </g>
+              <g>
+                <rect x="222" y="104" width="158" height="192" rx="16" fill="#fff" stroke="#DCE3E6"/>
+                <text x="240" y="134" font-size="12" font-weight="800" fill="#08799F" letter-spacing="1.2">ZAHLUNGEN</text>
+                <g font-size="13" fill="#333">
+                  <text x="240" y="166" font-weight="600">Auszahlungen</text>
+                  <rect x="240" y="174" width="122" height="6" rx="3" fill="#E8EEF0"/><rect x="240" y="174" width="96" height="6" rx="3" fill="#15B6E8"/>
+                  <text x="240" y="210" font-weight="600">Gebühren</text>
+                  <rect x="240" y="218" width="122" height="6" rx="3" fill="#E8EEF0"/><rect x="240" y="218" width="58" height="6" rx="3" fill="#08799F"/>
+                  <text x="240" y="254" font-weight="600">Belege</text>
+                  <rect x="240" y="262" width="122" height="6" rx="3" fill="#E8EEF0"/><rect x="240" y="262" width="74" height="6" rx="3" fill="#333"/>
+                </g>
+              </g>
+              <g>
+                <rect x="424" y="72" width="162" height="256" rx="18" fill="#2B2F32"/>
+                <text x="442" y="104" font-size="12" font-weight="800" fill="#8FDDF6" letter-spacing="1.2">BUCHHALTUNG</text>
+                <g font-size="13" fill="#fff" font-weight="600">
+                  <circle cx="452" cy="144" r="10" fill="#15B6E8"/><path d="M447 144l3.5 3.5 6-6.5" stroke="#1E2326" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                  <text x="470" y="149">Umsätze</text>
+                  <circle cx="452" cy="190" r="10" fill="#15B6E8"/><path d="M447 190l3.5 3.5 6-6.5" stroke="#1E2326" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                  <text x="470" y="195">Zahlungen</text>
+                  <circle cx="452" cy="236" r="10" fill="#15B6E8"/><path d="M447 236l3.5 3.5 6-6.5" stroke="#1E2326" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                  <text x="470" y="241">Gebühren</text>
+                  <circle cx="452" cy="282" r="10" fill="none" stroke="#15B6E8" stroke-width="2" stroke-dasharray="3 3"/>
+                  <text x="470" y="287" fill="#C5CED2">Abschluss</text>
+                </g>
+              </g>
+              <circle cx="222" cy="200" r="5" fill="#15B6E8"/>
+              <circle cx="424" cy="200" r="5" fill="#15B6E8"/>
+            </svg>
+          </div>
+        </figure>
+        <div class="float float--a" aria-hidden="true"><span class="ic">{{i:user}}</span><span><b>Fester Ansprechpartner</b>persönlich statt Ticket</span></div>
+        <a class="stamp" href="#foerderung" aria-label="Bis zu 80 Prozent Förderung möglich – mehr erfahren"><span class="stamp__pre">bis zu</span><span class="stamp__val">80&nbsp;%</span><span class="stamp__post">gefördert*</span></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Förderung -->
+  <section class="fundband on-dark" id="foerderung" aria-labelledby="h-fund">
+    <div class="wrap fundband__grid">
+      <div class="fundband__intro">
+        <span class="eyebrow">Förderung</span>
+        <h2 id="h-fund">Förderung der Gesamtkosten möglich.</h2>
+        <p>Je nach Sitz deines Unternehmens kann ein Großteil deiner EcomFix-Kosten – inklusive Jahresabschlussservice – gefördert werden. Wir prüfen deine Förderfähigkeit kostenlos.</p>
+        <a class="btn btn--primary mt-24" href="#preise">Eigenanteil berechnen {{i:arrow:arr}}</a>
+      </div>
+      <div class="fundband__card">
+        <span class="fundband__val">50&nbsp;%</span>
+        <h3>Alte Bundesländer</h3>
+        <p>{{states_alt}}</p>
+        <p class="fundband__ex">Beispiel: 1.908&nbsp;€ Jahreskosten → <b>954&nbsp;€ Eigenanteil</b></p>
+      </div>
+      <div class="fundband__card fundband__card--hl">
+        <span class="fundband__val">80&nbsp;%</span>
+        <h3>Neue Bundesländer</h3>
+        <p>{{states_neu}}</p>
+        <p class="fundband__ex">Beispiel: 1.908&nbsp;€ Jahreskosten → <b>381,60&nbsp;€ Eigenanteil</b></p>
+      </div>
+      <p class="fundband__note">* {{fund_note}}</p>
+    </div>
+  </section>
+
+  <!-- Problem -->
+  <section class="section section--soft" aria-labelledby="h-problem">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Die Herausforderung</span>
+        <h2 id="h-problem">Viele Verkaufskanäle. Unterschiedliche Abrechnungen. Wenig Zeit.</h2>
+        <p>Je mehr du verkaufst, desto mehr Daten entstehen – in unterschiedlichen Formaten, Zeiträumen und Systemen.</p>
+      </div>
+      <div class="grid g-3">
+        <article class="problem reveal">
+          <div class="ic-box">{{i:receipt}}</div>
+          <h3>Abrechnungen</h3>
+          <p>Amazon, eBay und dein Shop rechnen jeweils anders ab. Umsätze, Gebühren und Erstattungen stecken in unterschiedlichen Berichten.</p>
+        </article>
+        <article class="problem reveal">
+          <div class="ic-box">{{i:card}}</div>
+          <h3>Zahlungen</h3>
+          <p>Auszahlungen fassen viele Vorgänge zusammen. Welche Zahlung zu welcher Bestellung gehört, ist oft nicht auf den ersten Blick erkennbar.</p>
+        </article>
+        <article class="problem reveal">
+          <div class="ic-box">{{i:folder}}</div>
+          <h3>Belege</h3>
+          <p>Rechnungen, Gutschriften und Gebührenbelege liegen an verschiedenen Orten – und fehlen genau dann, wenn sie gebraucht werden.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Solution -->
+  <section class="section" aria-labelledby="h-solution">
+    <div class="wrap split">
+      <div class="reveal">
+        <span class="eyebrow">Die Lösung</span>
+        <h2 id="h-solution" class="mt-16">Eine zentrale Buchhaltungsdienstleistung – statt vieler Einzellösungen.</h2>
+        <p class="lead mt-16">Du konzentrierst dich auf deinen Onlinehandel. EcomFix unterstützt dich bei der laufenden Buchhaltung und der Verarbeitung deiner Verkaufs-, Zahlungs- und Abrechnungsdaten.</p>
+        <ul class="points">
+          <li><span class="ic-box">{{i:layers}}</span><div><h3>Ein Produkt, ein Ablauf</h3><p>Marktplätze, Belege und Buchhaltung sind keine getrennten Angebote – sondern eine laufende Dienstleistung.</p></div></li>
+          <li><span class="ic-box">{{i:euro}}</span><div><h3>Transparenter Einstiegspreis</h3><p>159&nbsp;€ netto im Monat inkl. 500 Belegen. Jeder weitere Verkaufskanal kostet 29,90&nbsp;€.</p></div></li>
+          <li><span class="ic-box">{{i:user}}</span><div><h3>Persönliche Betreuung</h3><p>Ein fester Ansprechpartner und klar definierte Verantwortlichkeiten.</p></div></li>
+          <li><span class="ic-box">{{i:plug}}</span><div><h3>Deine Systeme bleiben</h3><p>Wir berücksichtigen deinen Shop und dein Buchhaltungssystem – nach technischer Prüfung.</p></div></li>
+        </ul>
+      </div>
+      <div class="compare reveal" aria-label="Vergleich: vorher und mit EcomFix">
+        <div class="compare__cols">
+          <div class="compare__col">
+            <h3>Vorher</h3>
+            <ul>
+              <li class="no">{{i:x}} Exporte aus jedem Kanal einzeln</li>
+              <li class="no">{{i:x}} Auszahlungen ohne klare Zuordnung</li>
+              <li class="no">{{i:x}} Gebühren schwer nachvollziehbar</li>
+              <li class="no">{{i:x}} Belege verstreut oder fehlend</li>
+              <li class="no">{{i:x}} Buchhaltung „wenn Zeit ist“</li>
+            </ul>
+          </div>
+          <div class="compare__col">
+            <h3>Mit EcomFix</h3>
+            <ul>
+              <li class="yes">{{i:check}} Verkaufsdaten strukturiert verarbeitet</li>
+              <li class="yes">{{i:check}} Zahlungen zugeordnet</li>
+              <li class="yes">{{i:check}} Gebühren als Verkaufskosten sichtbar</li>
+              <li class="yes">{{i:check}} Belege organisiert</li>
+              <li class="yes">{{i:check}} Laufende, feste Bearbeitung</li>
+            </ul>
+          </div>
+        </div>
+        <div class="compare__foot">{{i:info}} Jahresabschluss optional über PlusFix – Steuerberatung bei Bedarf nach StBVV.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section section--soft" aria-labelledby="h-services">
+    <div class="wrap">
+      <div class="section-head reveal" style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;max-width:none;flex-wrap:wrap">
+        <div style="max-width:720px">
+          <span class="eyebrow">Das übernimmt EcomFix</span>
+          <h2 id="h-services">Leistungen mit klarem Nutzen.</h2>
+          <p>Neun Bausteine, ein laufender Prozess. Den genauen Umfang legen wir in deinem Angebot verbindlich fest.</p>
+        </div>
+        <a class="link-arrow" href="#leistungen">Alle Leistungen &amp; Grenzen {{i:arrow}}</a>
+      </div>
+      <div class="grid g-3">{{services:compact}}</div>
+    </div>
+  </section>
+
+  <!-- Segments -->
+  <section class="section" aria-labelledby="h-seg">
+    <div class="wrap">
+      <div class="section-head section-head--center reveal">
+        <span class="eyebrow">Für wen</span>
+        <h2 id="h-seg">Ein Produkt für kleine, wachsende und etablierte Onlinehändler.</h2>
+      </div>
+      <div class="grid g-3">
+        <article class="seg-card reveal">
+          <span class="tag">Kleine Onlinehändler</span>
+          <h3>Weniger Buchhaltungsaufwand. Mehr Zeit für deinen Shop.</h3>
+          <p>Für Einzelunternehmer und kleine Teams mit einem oder wenigen Verkaufskanälen.</p>
+          <ul>
+            <li>{{i:check}} Fester Einstiegspreis ab 159&nbsp;€</li>
+            <li>{{i:check}} Verständliche Leistungsbeschreibung</li>
+            <li>{{i:check}} Ein persönlicher Ansprechpartner</li>
+          </ul>
+        </article>
+        <article class="seg-card seg-card--featured reveal">
+          <span class="tag">Wachsende Onlinehändler</span>
+          <h3>Mehr Verkaufskanäle. Ein strukturierter Buchhaltungsprozess.</h3>
+          <p>Für Händler mit mehreren Marktplätzen und steigenden Bestellzahlen.</p>
+          <ul>
+            <li>{{i:check}} Jeder weitere Kanal nur +29,90&nbsp;€</li>
+            <li>{{i:check}} Nachvollziehbare Abläufe und Kontrollen</li>
+            <li>{{i:check}} Individueller Preis ab 25.001 Bestellungen</li>
+          </ul>
+        </article>
+        <article class="seg-card reveal">
+          <span class="tag">Etablierte Unternehmen</span>
+          <h3>Bestehende Systeme integrieren. Verantwortlichkeiten klar regeln.</h3>
+          <p>Für Unternehmen mit Finanzleitung, IT und externer Steuerkanzlei.</p>
+          <ul>
+            <li>{{i:check}} Abstimmung mit IT und Finanzleitung</li>
+            <li>{{i:check}} Definierte Zuständigkeiten</li>
+            <li>{{i:check}} Jahresabschluss optional dazubuchbar</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Schnittstellen -->
+  <section class="section section--soft section--tight" aria-labelledby="h-sys">
+    <div class="wrap">
+      <div class="split">
+        <div class="reveal">
+          <span class="eyebrow">Schnittstellen</span>
+          <h2 id="h-sys" class="mt-16">Wir arbeiten mit dem, was du schon nutzt.</h2>
+          <p class="lead mt-16">Verkaufskanäle, Zahlungsanbieter, Tools und Buchhaltungssoftware bleiben bestehen. Wir binden sie per Schnittstelle oder regelmäßigem Datenimport an.</p>
+          <div class="mini-flow" aria-label="Datenfluss: Marktplatz, Zahlungen, EcomFix, Buchhaltung">
+            <span>{{i:store}} Marktplatz</span><i aria-hidden="true"></i><span>{{i:card}} Zahlungen</span><i aria-hidden="true"></i><span class="hl">EcomFix</span><i aria-hidden="true"></i><span>{{i:file}} Buchhaltung</span>
+          </div>
+          <a class="link-arrow mt-24" href="#schnittstellen" style="display:inline-flex">Alle Schnittstellen ansehen {{i:arrow}}</a>
+        </div>
+        <div class="logo-wall reveal">
+          <a class="logo-tile" href="#amazon">{{logo:amazon}}<span>Marktplatz</span></a>
+          <a class="logo-tile" href="#ebay">{{logo:ebay}}<span>Marktplatz</span></a>
+          <a class="logo-tile" href="#shopify">{{logo:shopify}}<span>Shopsystem</span></a>
+          <a class="logo-tile" href="#h-tools">{{logo:billbee}}<span>Warenwirtschaft</span></a>
+          <a class="logo-tile" href="#h-tools">{{logo:stripe}}<span>Zahlungen</span></a>
+          <a class="logo-tile" href="#h-tools">{{logo:sumup}}<span>Zahlungen</span></a>
+          <a class="logo-tile" href="#h-tools">{{logo:adyen}}<span>Zahlungen</span></a>
+          <a class="logo-tile" href="#h-tools">{{logo:mollie}}<span>Zahlungen</span></a>
+          <a class="logo-tile" href="#h-tools">{{logo:gocardless}}<span>Lastschrift</span></a>
+          <a class="logo-tile logo-tile--acc" href="#h-acc">{{logo:datev}}<span>Buchhaltung</span></a>
+          <a class="logo-tile logo-tile--acc" href="#h-acc">{{logo:lexware}}<span>Buchhaltung</span></a>
+          <a class="logo-tile logo-tile--acc" href="#h-acc">{{logo:sevdesk}}<span>Buchhaltung</span></a>
+          <a class="logo-tile logo-tile--acc" href="#h-acc">{{logo:agenda}}<span>Buchhaltung</span></a>
+          <a class="logo-tile logo-tile--more" href="#h-channels"><b>+4</b><span>weitere Kanäle</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing + calculator -->
+  <section class="section" aria-labelledby="h-price-home" id="start-preis">
+    <div class="wrap">
+      <div class="section-head section-head--center reveal">
+        <span class="eyebrow">Preis &amp; Förderung</span>
+        <h2 id="h-price-home">Ein Preis. Klare Regeln. Dein Eigenanteil auf einen Blick.</h2>
+        <p>Berechne Monatspreis, Gesamtkosten für 12 Monate und deine mögliche Förderung. Die Berechnung erfolgt ausschließlich in deinem Browser.</p>
+      </div>
+      {{formula}}
+      <div data-calc="home" class="reveal"></div>
+      <noscript><p class="note">Der Preisrechner benötigt JavaScript. Formel: 159&nbsp;€ + 29,90&nbsp;€ je weiterem Verkaufskanal, bis 2.500 Bestellungen und 500 Belege im Monat; Bestellstaffel ab 4,90&nbsp;€, je weitere 500 Belege ab 24,90&nbsp;€.</p></noscript>
+    </div>
+  </section>
+
+  <!-- Accelerator teaser -->
+  <section class="section section--soft" aria-labelledby="h-acc-home">
+    <div class="wrap split">
+      <div class="reveal">
+        <span class="eyebrow">EcomFix Accelerator</span>
+        <h2 id="h-acc-home" class="mt-16">Mehr als Buchhaltung: Wachstum mit System.</h2>
+        <p class="lead mt-16">Im Accelerator-Programm begleiten unsere Acceleratoren ausgewählte Onlineshops mit Kennzahlen, Margenanalyse je Kanal und Liquiditätsplanung – auf Basis sauberer Buchhaltungsdaten.</p>
+        <div class="btn-row mt-24"><a class="btn btn--dark" href="#accelerator">Programm &amp; geführte Shops {{i:arrow:arr}}</a></div>
+      </div>
+      <ol class="acc-steps reveal" aria-label="Programmphasen">
+        <li><span>01</span><div><b>Analyse</b><p>Ausgangslage, Kanäle, Zahlen</p></div></li>
+        <li><span>02</span><div><b>Fundament</b><p>Saubere Buchhaltung &amp; Datenflüsse</p></div></li>
+        <li><span>03</span><div><b>Steuerung</b><p>Kennzahlen, Margen, Liquidität</p></div></li>
+        <li><span>04</span><div><b>Skalierung</b><p>Neue Kanäle &amp; Fördermittel</p></div></li>
+      </ol>
+    </div>
+    <div class="wrap mt-32">{{accel_banner}}</div>
+  </section>
+
+  <!-- Process -->
+  <section class="section" aria-labelledby="h-proc">
+    <div class="wrap">
+      <div class="section-head section-head--center reveal">
+        <span class="eyebrow">So funktioniert's</span>
+        <h2 id="h-proc">Von der Analyse bis zur laufenden Betreuung.</h2>
+        <p>Kein Checkout, keine Überraschungen: Du erhältst ein individuelles Angebot auf Basis deiner tatsächlichen Situation.</p>
+      </div>
+      <ol class="process reveal">
+        <li><span class="process__no">1</span><h3>Kostenlose Analyse</h3><p>Wir sehen uns Kanäle, Volumen, Systeme und deine Förderfähigkeit an.</p></li>
+        <li><span class="process__no">2</span><h3>Individuelles Angebot</h3><p>Mit klarem Leistungsumfang und 12 Monaten Laufzeit.</p></li>
+        <li><span class="process__no">3</span><h3>Einrichtung</h3><p>Gemeinsam richten wir Datenwege, Belegablage und Zuständigkeiten ein.</p></li>
+        <li><span class="process__no">4</span><h3>Laufende Betreuung</h3><p>Wir bearbeiten deine Buchhaltung laufend – mit festem Ansprechpartner.</p></li>
+      </ol>
+      <p class="center mt-48"><a class="link-arrow" href="#ablauf">Ablauf im Detail {{i:arrow}}</a></p>
+    </div>
+  </section>
+
+  <!-- Trust -->
+  <section class="section dark on-dark" aria-labelledby="h-trust">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Vertrauen</span>
+        <h2 id="h-trust" class="mt-16">Ein verantwortlicher Anbieter. Klare Grenzen. Persönlicher Kontakt.</h2>
+        <p>EcomFix ist ein Produkt der PlusFix GmbH aus Berlin. Du weißt jederzeit, wer was übernimmt.</p>
+      </div>
+      <div class="trust">
+        <div class="trust__item reveal"><span class="ic-box">{{i:building}}</span><h3>PlusFix GmbH als Anbieter</h3><p>Ein verantwortliches Unternehmen mit Sitz in Berlin – kein anonymes Software-Abo.</p></div>
+        <div class="trust__item reveal"><span class="ic-box">{{i:scale}}</span><h3>Transparente Leistungsgrenzen</h3><p>Wir sagen klar, was EcomFix übernimmt – und wann ein Steuerberater nach StBVV hinzukommt.</p></div>
+        <div class="trust__item reveal"><span class="ic-box">{{i:shield}}</span><h3>Datensparsam &amp; versichert</h3><p>Keine Passwörter, keine Bankzugänge über die Website. Vermögensschadenhaftpflicht bei Hiscox mit 1 Mio. € Deckungssumme.</p></div>
+        <div class="trust__item reveal"><span class="ic-box">{{i:chat}}</span><h3>Persönlich erreichbar</h3><p>Ein fester Ansprechpartner, der dein Unternehmen kennt.</p></div>
+      </div>
+      <div class="provider reveal">
+        <div class="provider__who">
+          <span class="provider__logo" aria-hidden="true">P<b>+</b></span>
+          <div><strong>EcomFix ist ein Produkt der PlusFix GmbH</strong><p>{{co:street}} · {{co:zip}} {{co:city}} · Nur für Geschäftskunden</p></div>
+        </div>
+        <a class="btn btn--ghost" href="#ueber">Über PlusFix {{i:arrow:arr}}</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ teaser -->
+  <section class="section" aria-labelledby="h-faq-home">
+    <div class="wrap split split--top">
+      <div class="reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="h-faq-home" class="mt-16">Häufige Fragen, klare Antworten.</h2>
+        <p class="lead mt-16">Alles zu Leistungen, Preisen, Förderung, Schnittstellen und Zusammenarbeit.</p>
+        <a class="btn btn--ghost mt-24" href="#faq">Alle Fragen ansehen {{i:arrow:arr}}</a>
+      </div>
+      <div class="faq reveal">{{faq_teaser}}</div>
+    </div>
+  </section>
+
+  {{cta}}
+</section>
